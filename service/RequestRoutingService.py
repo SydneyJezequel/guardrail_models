@@ -32,11 +32,3 @@ class RequestRoutingService:
         res = self.slm_classifier.classify(request)
         return res, "Petit LLM"
 
-
-
-# ---- Initialisation du service ----
-router_service = RequestRoutingService(heuristicFilter, requestClassifier, slm)
-
-# Exemple d'utilisation :
-# result, method = router_service.route_request("Optimise l’architecture du code.")
-# print(result, method)

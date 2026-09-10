@@ -15,7 +15,7 @@ CONNECTORS = r'\b(et|ou|mais|donc|car|ensuite|en même temps|tout en)\b'
 EMBEDDED_MODEL = 'all-MiniLM-L6-v2'
 
 # Classificateur :
-CLF_PATH = 'classifier.joblib'      # Fichier du modèle ML sauvegardé
+CLF_PATH = 'classifier.joblib'                     # Installer  Fichier du modèle ML sauvegardé
 SEUIL_DE_CONFIANCE_CLASSIFICATEUR = 0.8            # Seuil de confiance minimal pour accepter la prédiction du modèle
 
 
@@ -23,5 +23,4 @@ SEUIL_DE_CONFIANCE_CLASSIFICATEUR = 0.8            # Seuil de confiance minimal 
 # ------------- Paramètres du LLM -------------
 SLM_MODEL = "distilbert-finetuned-classification"
 SLM_MODEL_TASK = "text-classification"
-
 
