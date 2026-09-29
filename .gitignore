@@ -1,0 +1,23 @@
+# Environnements virtuels / cache Python :
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+
+
+# Secrets :
+.env
+
+
+# Artefacts de travail / IDE :
+.DS_Store
+.idea
+checkpoints_tmp
+
+
+# Modèles entraînés (non versionnés) :
+entrainement_classifier/models/
+

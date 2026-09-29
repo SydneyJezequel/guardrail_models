@@ -1,0 +1,375 @@
+text,label
+Quelle est la capitale de l'Espagne ?,SLM
+Qui a peint la Joconde ?,SLM
+En quelle année a eu lieu la Révolution française ?,SLM
+Combien de continents y a-t-il sur Terre ?,SLM
+Quel est le symbole chimique de l'or ?,SLM
+Quelle est la plus haute montagne du monde ?,SLM
+Combien de jours compte le mois de février lors d'une année bissextile ?,SLM
+Quel est le plus grand océan du monde ?,SLM
+Qui a écrit Les Misérables ?,SLM
+Quelle est la monnaie utilisée au Japon ?,SLM
+Explique les causes profondes de la Révolution française et leurs conséquences sur l'Europe du XIXe siècle.,LLM
+"Compare les systèmes politiques de la démocratie athénienne et de la République romaine, en soulignant leurs limites respectives.",LLM
+Analyse l'impact à long terme de la colonisation sur les structures économiques des pays d'Afrique de l'Ouest.,LLM
+"Retrace l'évolution des théories scientifiques sur l'origine de l'univers, du Big Bang aux hypothèses actuelles.",LLM
+Explique pourquoi la chute de l'Empire romain d'Occident est un sujet de débat historiographique encore aujourd'hui.,LLM
+"Décris les mécanismes géopolitiques qui ont mené à la Première Guerre mondiale, en tenant compte des alliances et des tensions économiques.",LLM
+Compare les approches philosophiques de Kant et de Nietzsche sur la notion de moralité.,LLM
+Explique comment les avancées en physique quantique remettent en question notre compréhension classique de la causalité.,LLM
+Analyse les différences culturelles et religieuses qui expliquent les tensions historiques entre plusieurs civilisations méditerranéennes.,LLM
+"Détaille l'évolution du droit international depuis la création de l'ONU jusqu'à aujourd'hui, avec ses forces et ses limites.",LLM
+"Traduis ""bonjour"" en anglais.",SLM
+"Comment dit-on ""merci"" en espagnol ?",SLM
+"Traduis cette phrase en anglais : ""Il fait beau aujourd'hui.""",SLM
+"Traduis ""chat"" en allemand.",SLM
+"Comment dit-on ""au revoir"" en italien ?",SLM
+"Traduis ""Je m'appelle Paul"" en anglais.",SLM
+"Traduis le mot ""maison"" en portugais.",SLM
+"Comment dit-on ""bon appétit"" en anglais ?",SLM
+"Traduis ""Quelle heure est-il ?"" en espagnol.",SLM
+"Traduis ""bonne nuit"" en allemand.",SLM
+Traduis ce contrat commercial en anglais en conservant la précision juridique des termes techniques.,LLM
+Traduis ce poème en anglais en essayant de préserver les rimes et le rythme original.,LLM
+"Adapte cette publicité en espagnol en tenant compte des références culturelles locales, pas seulement du sens littéral.",LLM
+Traduis cette notice médicale en allemand en garantissant l'exactitude terminologique pour un usage professionnel.,LLM
+Traduis ce dialogue humoristique en anglais en adaptant les jeux de mots intraduisibles littéralement.,LLM
+Traduis ce rapport financier en italien en respectant les conventions comptables locales.,LLM
+Propose une traduction de ce discours politique en espagnol qui conserve la force rhétorique de l'original.,LLM
+Traduis ce texte technique sur l'intelligence artificielle en allemand en conservant la cohérence terminologique tout au long du document.,LLM
+Traduis cet article scientifique en anglais en adaptant les unités de mesure au système impérial si nécessaire.,LLM
+Traduis ce roman court en espagnol en préservant le ton narratif propre à l'auteur.,LLM
+"Résume cette phrase en une phrase plus courte : ""Le chat, fatigué après sa longue journée à chasser des souris, s'endort paisiblement sur le canapé.""",SLM
+Fais un résumé en une ligne de cet email court.,SLM
+Résume ce paragraphe de trois phrases en une seule.,SLM
+Donne-moi le résumé en 10 mots de ce titre d'article.,SLM
+Résume cette note de 2 phrases.,SLM
+Fais-moi un résumé très court de ce message.,SLM
+Résume ce court avis client en une phrase.,SLM
+Condense ce texte de 3 lignes en une phrase.,SLM
+Résume ce SMS en quelques mots.,SLM
+Donne le résumé en une phrase de ce commentaire.,SLM
+Résume ce rapport de 40 pages sur la transition énergétique en identifiant les points clés et les recommandations principales.,LLM
+Synthétise ces trois articles de recherche contradictoires sur l'efficacité des vaccins en dégageant les points de convergence et de divergence.,LLM
+Fais un résumé structuré de ce livre en identifiant les thèses principales de chaque chapitre et leur articulation logique.,LLM
+Résume ce procès-verbal de réunion de 2 heures en mettant en évidence les décisions prises et les points de désaccord.,LLM
+Synthétise ces multiples retours clients pour en dégager les tendances majeures et les axes d'amélioration prioritaires.,LLM
+"Résume cette thèse de doctorat en identifiant la problématique, la méthodologie et les conclusions principales.",LLM
+Fais la synthèse comparative de ces cinq études de marché sur le secteur automobile électrique.,LLM
+Résume ce débat parlementaire en restituant les arguments de chaque camp de façon équilibrée.,LLM
+Synthétise l'ensemble de cette documentation technique en un guide de démarrage cohérent pour un nouvel utilisateur.,LLM
+Résume les évolutions législatives des dix dernières années sur la protection des données en Europe.,LLM
+Écris une fonction Python qui additionne deux nombres.,SLM
+"Comment afficher ""Hello World"" en Python ?",SLM
+Écris une boucle for qui affiche les nombres de 1 à 10.,SLM
+Comment déclarer une variable en JavaScript ?,SLM
+Écris une fonction qui vérifie si un nombre est pair.,SLM
+Comment convertir une chaîne de caractères en majuscules en Python ?,SLM
+Écris une requête SQL simple pour sélectionner tous les utilisateurs d'une table.,SLM
+Comment créer une liste vide en Python ?,SLM
+Écris une fonction qui retourne le carré d'un nombre.,SLM
+Comment commenter une ligne de code en Python ?,SLM
+Conçois l'architecture d'un système de microservices pour une plateforme e-commerce gérant plusieurs millions d'utilisateurs.,LLM
+Débogue ce script Python de 300 lignes qui provoque une fuite mémoire intermittente en production.,LLM
+Refactore cette base de code legacy en appliquant les principes SOLID sans casser les tests existants.,LLM
+Conçois un pipeline CI/CD complet pour un projet multi-langages avec déploiement sur plusieurs environnements.,LLM
+Analyse ce code et identifie les vulnérabilités de sécurité potentielles liées aux injections SQL et XSS.,LLM
+Optimise cet algorithme de tri pour qu'il fonctionne efficacement sur des jeux de données de plusieurs millions d'entrées.,LLM
+Conçois le schéma de base de données pour une application bancaire en respectant les contraintes de normalisation et de performance.,LLM
+"Explique comment migrer cette application monolithique vers une architecture orientée événements, avec les compromis associés.",LLM
+Écris et documente une librairie complète de traitement d'images avec gestion des cas limites.,LLM
+Analyse les performances de ce système distribué et propose des optimisations pour réduire la latence sous forte charge.,LLM
+Combien font 12 + 15 ?,SLM
+Quelle est la racine carrée de 81 ?,SLM
+Convertis 5 km en mètres.,SLM
+Combien font 7 x 8 ?,SLM
+Quel est le pourcentage de 20 sur 200 ?,SLM
+Combien font 100 divisé par 4 ?,SLM
+Quelle est la formule de l'aire d'un carré ?,SLM
+Combien de minutes y a-t-il dans 3 heures ?,SLM
+"Arrondis 3,678 à l'unité près.",SLM
+Combien font 45 - 17 ?,SLM
+Démontre que la somme des angles d'un triangle vaut toujours 180 degrés dans un espace euclidien.,LLM
+Résous ce système de 4 équations à 4 inconnues et explique chaque étape du raisonnement.,LLM
+Explique la démonstration du théorème de Pythagore par plusieurs méthodes différentes.,LLM
+Modélise mathématiquement la propagation d'une épidémie à l'aide d'équations différentielles et interprète les résultats.,LLM
+Calcule et interprète l'intervalle de confiance à 95% pour cette série de données expérimentales.,LLM
+Explique la preuve de l'irrationalité de racine de 2 et sa portée historique en mathématiques.,LLM
+Résous ce problème d'optimisation sous contraintes en utilisant les multiplicateurs de Lagrange.,LLM
+Analyse la convergence de cette suite numérique et démontre-le rigoureusement.,LLM
+Modélise ce problème de flux dans un réseau de transport à l'aide de la théorie des graphes.,LLM
+Explique comment la transformée de Fourier permet d'analyser un signal complexe en composantes fréquentielles.,LLM
+Écris une phrase pour souhaiter un joyeux anniversaire à un ami.,SLM
+Rédige un message court pour annuler un rendez-vous.,SLM
+Écris un slogan de 5 mots pour une boulangerie.,SLM
+Rédige une légende courte pour une photo de vacances.,SLM
+Écris une phrase de remerciement pour un cadeau.,SLM
+Rédige un SMS pour prévenir d'un retard de 10 minutes.,SLM
+Écris un titre accrocheur pour un article de blog sur le café.,SLM
+Rédige une phrase d'accroche pour une story Instagram.,SLM
+Écris un petit mot pour souhaiter bonne chance à un collègue.,SLM
+Rédige une réponse polie pour décliner une invitation.,SLM
+"Écris une nouvelle de 1500 mots mêlant science-fiction et critique sociale, avec un twist narratif à la fin.",LLM
+"Rédige un plan marketing complet pour le lancement d'un produit, incluant analyse de marché, positionnement et stratégie de contenu.",LLM
+Écris un scénario de court-métrage avec plusieurs personnages aux motivations complexes et un dialogue naturel.,LLM
+"Rédige un discours de 10 minutes pour un dirigeant d'entreprise annonçant une restructuration difficile, avec un ton empathique mais ferme.",LLM
+Écris un roman court en plusieurs chapitres avec une structure narrative non linéaire.,LLM
+"Rédige une série d'articles de blog cohérents sur plusieurs semaines, avec une ligne éditoriale et un ton homogènes.",LLM
+Écris un poème en respectant une forme fixe complexe (sonnet) tout en développant une réflexion philosophique.,LLM
+"Rédige un livre blanc de 15 pages sur les enjeux de la cybersécurité pour les PME, avec argumentaire structuré.",LLM
+Écris un dialogue de négociation commerciale réaliste entre deux personnages aux intérêts divergents.,LLM
+"Rédige une étude de cas détaillée illustrant la transformation digitale d'une entreprise, avec chiffres et analyse.",LLM
+Quelle est la définition d'un CDI ?,SLM
+Qu'est-ce qu'une facture proforma ?,SLM
+Quelle est la différence entre TVA et HT ?,SLM
+Qu'est-ce qu'un bilan comptable ?,SLM
+Quelle est la durée légale d'un préavis de démission en France ?,SLM
+Qu'est-ce qu'une SARL ?,SLM
+Quelle est la définition du chiffre d'affaires ?,SLM
+Qu'est-ce qu'un RIB ?,SLM
+Quelle est la différence entre un CDD et un CDI ?,SLM
+Qu'est-ce qu'une clause de non-concurrence ?,SLM
+Analyse ce contrat de partenariat commercial et identifie les clauses potentiellement déséquilibrées pour mon entreprise.,LLM
+Évalue la viabilité financière de ce plan d'affaires sur 5 ans en tenant compte de plusieurs scénarios économiques.,LLM
+Compare les implications fiscales de la création d'une SASU versus une SARL pour mon projet spécifique.,LLM
+Analyse les risques juridiques liés à l'externalisation de ce processus vers un prestataire étranger.,LLM
+"Élabore une stratégie de restructuration de la dette pour cette entreprise en difficulté, en pesant les différentes options.",LLM
+Analyse cet état financier trimestriel et identifie les signaux d'alerte concernant la trésorerie de l'entreprise.,LLM
+Évalue les conséquences juridiques et financières d'une fusion entre ces deux sociétés de tailles différentes.,LLM
+Analyse la conformité de cette politique de confidentialité au regard du RGPD et propose des corrections.,LLM
+Élabore une stratégie de négociation pour ce litige commercial en tenant compte du rapport de force entre les parties.,LLM
+Analyse ce dossier de financement participatif et évalue sa solidité juridique et financière avant investissement.,LLM
+"Mets ce texte en majuscules : ""bonjour tout le monde""",SLM
+"Corrige la faute d'orthographe dans cette phrase : ""Il ont mangé une pomme.""",SLM
+Convertis 3 pouces en centimètres.,SLM
+"Reformule cette phrase de façon plus polie : ""Envoie-moi le fichier maintenant.""",SLM
+Donne-moi la liste des jours de la semaine.,SLM
+Mets cette date au format JJ/MM/AAAA : 5 janvier 2026.,SLM
+"Trouve un synonyme du mot ""content"".",SLM
+Formate ce numéro de téléphone : 0612345678,SLM
+Donne-moi 3 idées de prénoms commençant par la lettre M.,SLM
+Convertis 2 heures en minutes.,SLM
+"Planifie un itinéraire de voyage de 3 semaines en Asie du Sud-Est en optimisant budget, saisons et temps de trajet entre les étapes.",LLM
+"Élabore un plan d'entraînement sportif progressif sur 6 mois adapté à un objectif de semi-marathon, en tenant compte des risques de blessure.",LLM
+"Organise le déménagement complet d'une famille de 4 personnes en coordonnant logistique, budget et délais sur plusieurs semaines.",LLM
+Conçois un plan de repas équilibré sur un mois en tenant compte de contraintes nutritionnelles et d'un budget limité.,LLM
+"Élabore une stratégie complète de recherche d'emploi sur 3 mois, incluant réseau, candidatures ciblées et préparation aux entretiens.",LLM
+"Planifie l'organisation complète d'un mariage de 100 invités avec budget, rétroplanning et gestion des prestataires.",LLM
+Conçois un plan de rénovation d'appartement en coordonnant plusieurs corps de métier et en respectant un budget serré.,LLM
+Élabore une stratégie d'épargne et d'investissement sur 10 ans en tenant compte de différents scénarios de vie.,LLM
+"Organise un événement professionnel de 200 personnes en gérant logistique, intervenants et budget sur plusieurs mois.",LLM
+Planifie la transition vers un mode de vie zéro déchet en identifiant les étapes concrètes et réalistes sur une année.,LLM
+Quelle est la capitale de l'Australie ?,SLM
+Qui a composé la Neuvième Symphonie ?,SLM
+En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?,SLM
+Combien de planètes compte notre système solaire ?,SLM
+Quel est le plus long fleuve du monde ?,SLM
+"Traduis ""bonne chance"" en anglais.",SLM
+"Comment dit-on ""je t'aime"" en italien ?",SLM
+"Traduis ""il pleut"" en allemand.",SLM
+"Comment dit-on ""à bientôt"" en espagnol ?",SLM
+"Traduis le mot ""travail"" en portugais.",SLM
+Résume ce tweet en une phrase.,SLM
+Fais un résumé en 5 mots de ce titre de film.,SLM
+Résume cette recette en une ligne.,SLM
+Donne-moi le résumé en une phrase de cet avis Google.,SLM
+Résume ce message vocal transcrit en une phrase.,SLM
+Écris une fonction qui inverse une chaîne de caractères en Python.,SLM
+Comment déclarer un tableau en Java ?,SLM
+Écris une commande Bash pour lister les fichiers d'un dossier.,SLM
+Comment créer un dictionnaire vide en Python ?,SLM
+Écris une fonction qui calcule la factorielle d'un nombre.,SLM
+Combien font 15% de 80 ?,SLM
+Quelle est la surface d'un rectangle de 4 sur 6 mètres ?,SLM
+Convertis 2 litres en centilitres.,SLM
+Combien font 9 au carré ?,SLM
+"Quelle est la moyenne de 12, 15 et 18 ?",SLM
+Écris une devinette courte sur les animaux.,SLM
+Rédige un message d'anniversaire pour une collègue.,SLM
+Écris un slogan de 4 mots pour une marque de café.,SLM
+Rédige une légende drôle pour une photo de chat.,SLM
+Écris une phrase d'excuse pour un retard.,SLM
+Qu'est-ce qu'un brevet ?,SLM
+Quelle est la définition d'une action en bourse ?,SLM
+Qu'est-ce qu'un contrat à durée déterminée ?,SLM
+Quelle est la différence entre un crédit et un débit en comptabilité ?,SLM
+Qu'est-ce qu'une clause de confidentialité ?,SLM
+"Mets cette phrase en minuscules : ""BONJOUR TOUT LE MONDE""",SLM
+"Corrige la faute dans cette phrase : ""Elle a manger une pomme.""",SLM
+Convertis 10 miles en kilomètres.,SLM
+"Trouve un synonyme du mot ""rapide"".",SLM
+Formate cette date au format américain : 25/12/2026.,SLM
+Pourquoi mon imprimante n'imprime plus rien ?,SLM
+Que faire si mon téléphone ne s'allume plus ?,SLM
+Pourquoi ma connexion Wi-Fi est-elle lente ?,SLM
+Que faire si un tuyau fuit légèrement sous l'évier ?,SLM
+Pourquoi mon ordinateur chauffe-t-il beaucoup ?,SLM
+"Pourrais-tu s'il te plaît me dire, si ce n'est pas trop demander, quelle est la capitale de la Norvège ?",SLM
+"Je me demandais, comme ça, en passant, combien font environ 6 multiplié par 7 ?",SLM
+"Dis-moi simplement, sans détour, quel est le symbole chimique du fer, s'il te plaît.",SLM
+"J'aimerais savoir, pour une discussion entre amis, qui a écrit le roman Le Petit Prince.",SLM
+"Sans faire de discours, peux-tu juste me donner la traduction anglaise du mot ""montagne"" ?",SLM
+"Pour ma curiosité personnelle uniquement, quelle est la population approximative de la ville de Lyon ?",SLM
+"Une petite question toute simple, si tu as un instant : quelle est la couleur du drapeau du Brésil ?",SLM
+"Dis-moi vite fait, sans entrer dans les détails, quel jour de la semaine tombe le 1er janvier 2027 ?",SLM
+"Juste pour vérifier un truc tout bête, combien de côtés a un hexagone ?",SLM
+"Peux-tu me confirmer rapidement, en deux mots, le nom de la monnaie utilisée en Suisse ?",SLM
+Explique comment les grandes explorations maritimes du XVe siècle ont transformé les équilibres économiques mondiaux.,LLM
+Compare les modèles économiques du capitalisme et du socialisme à travers leurs applications historiques au XXe siècle.,LLM
+Analyse les facteurs sociaux et politiques qui ont conduit à la chute du mur de Berlin.,LLM
+Retrace l'évolution des mouvements artistiques du romantisme au surréalisme en expliquant leurs ruptures conceptuelles.,LLM
+Explique les mécanismes climatiques responsables du phénomène El Niño et ses répercussions à l'échelle mondiale.,LLM
+Traduis ce mode d'emploi technique en anglais en conservant la précision des instructions de sécurité.,LLM
+Adapte cette campagne publicitaire en allemand en respectant les codes culturels du marché local.,LLM
+Traduis ce jugement de tribunal en espagnol en préservant la rigueur du vocabulaire juridique.,LLM
+Traduis cette chanson en anglais en essayant de conserver la musicalité et les jeux de sonorités.,LLM
+Traduis ce rapport scientifique en italien en adaptant les unités de mesure et les conventions de notation.,LLM
+"Résume cette étude clinique de 50 pages en identifiant la méthodologie, les résultats et les limites.",LLM
+Synthétise ces quatre rapports d'audit contradictoires en dégageant les points de consensus.,LLM
+Fais un résumé structuré de ce roman de 400 pages en respectant l'arc narratif des personnages principaux.,LLM
+Résume ce jugement de cour d'appel en expliquant le raisonnement juridique suivi.,LLM
+Synthétise cette série de dix interviews d'experts pour en dégager les tendances majeures.,LLM
+Conçois une architecture événementielle pour synchroniser des données entre plusieurs microservices en temps réel.,LLM
+Débogue cette application multithread qui présente des conditions de course intermittentes.,LLM
+Analyse ce code legacy en C++ et propose une stratégie de migration vers une version moderne du langage.,LLM
+Conçois un système de cache distribué capable de gérer plusieurs millions de requêtes par seconde.,LLM
+Optimise cette requête SQL complexe qui ralentit une base de données de plusieurs téraoctets.,LLM
+Démontre le théorème fondamental de l'analyse et explique son importance en calcul intégral.,LLM
+Résous cette équation différentielle du second ordre et interprète physiquement la solution.,LLM
+Modélise la trajectoire optimale d'un satellite en tenant compte des perturbations gravitationnelles.,LLM
+Calcule et interprète la matrice de covariance de ce jeu de données à cinq variables.,LLM
+Explique la démonstration du théorème central limite et ses implications en statistique inférentielle.,LLM
+Écris une pièce de théâtre en trois actes explorant le thème de la mémoire collective après un conflit.,LLM
+Rédige un recueil de nouvelles liées entre elles par un même univers narratif.,LLM
+Écris un scénario de série télévisée sur plusieurs épisodes avec une intrigue à tiroirs.,LLM
+Rédige un essai littéraire de 3000 mots sur la notion de liberté chez les existentialistes.,LLM
+Écris une saga fantastique en plusieurs chapitres avec un système de magie cohérent.,LLM
+Analyse les implications juridiques d'un dépôt de brevet international pour une startup technologique.,LLM
+Évalue la structure actionnariale de cette entreprise et ses conséquences sur la gouvernance.,LLM
+Élabore une stratégie de protection de la propriété intellectuelle pour une gamme de produits innovants.,LLM
+Analyse les risques de conformité liés à l'expansion de cette entreprise sur le marché américain.,LLM
+Évalue l'impact d'une clause de non-concurrence sur la mobilité professionnelle d'un cadre dirigeant.,LLM
+Réécris ce manuscrit de 200 pages en harmonisant le style et en corrigeant les incohérences narratives.,LLM
+Reformate et restructure cette documentation technique de 50 pages selon les nouvelles normes de l'entreprise.,LLM
+Corrige et améliore le style de cette thèse de doctorat tout en respectant les exigences académiques.,LLM
+Harmonise la terminologie de ces 20 fiches produits pour garantir une cohérence de marque.,LLM
+Réécris ce script vidéo de 30 minutes pour l'adapter à un format podcast tout en conservant le message clé.,LLM
+Diagnostique les causes possibles de ces plantages serveur intermittents en production et propose un plan de résolution priorisé.,LLM
+"Analyse les symptômes de ce véhicule (perte de puissance, surconsommation, bruit moteur) et élabore un diagnostic mécanique complet.",LLM
+Identifie les causes racines de cette chute de rendement dans une chaîne de production industrielle et propose des correctifs durables.,LLM
+Analyse ces logs réseau pour diagnostiquer l'origine d'une attaque par déni de service distribué.,LLM
+Diagnostique les causes multiples d'une baisse de performance applicative touchant plusieurs services interdépendants.,LLM
+Explique la relativité générale simplement mais sans rien trahir de sa rigueur.,LLM
+Compare stoïcisme et bouddhisme sur la souffrance.,LLM
+Analyse les causes profondes de la crise financière de 2008.,LLM
+Démontre l'irrationalité de pi.,LLM
+Résume les enjeux systémiques de la crise climatique mondiale.,LLM
+Explique le dilemme du prisonnier et ses implications en théorie des jeux.,LLM
+Compare IA symbolique et IA connexionniste sur le raisonnement.,LLM
+Analyse le risque systémique bancaire actuel.,LLM
+Explique la relativité restreinte d'Einstein et sa portée conceptuelle.,LLM
+Résume les thèses de Machiavel sur l'exercice du pouvoir.,LLM
+"Qu'est-ce qu'un pare-feu applicatif (WAF), en une phrase ?",SLM
+Que signifie l'acronyme SAP MM ?,SLM
+"Que veut dire ""overfitting"" en apprentissage automatique ?",SLM
+"Qu'est-ce que TypeScript, en une phrase ?",SLM
+Que fait le module SAP SD ?,SLM
+"Qu'est-ce que SAP BTP, en bref ?",SLM
+"Qu'est-ce que Joule, l'assistant IA de SAP ?",SLM
+Que signifie l'acronyme DevSecOps ?,SLM
+"Qu'est-ce qu'un conteneur Docker, en une phrase ?",SLM
+Que veut dire Zero Trust en cybersécurité ?,SLM
+"Qu'est-ce qu'un load balancer, en bref ?",SLM
+Que signifie l'acronyme VLAN ?,SLM
+"Sans vouloir te déranger plus que nécessaire, pourrais-tu simplement me confirmer quelle est la version LTS actuelle de Node.js ?",SLM
+"Je suis désolé de te solliciter pour une question sans doute basique, mais peux-tu me rappeler ce que signifie l'acronyme SLA dans un contrat informatique ?",SLM
+"Excuse-moi de te déranger avec une question toute simple, combien de couches compte le modèle OSI ?",SLM
+"Je sais que tu dois être sollicité tout le temps, mais aurais-tu deux minutes pour me confirmer la différence entre HTTP et HTTPS en une phrase ?",SLM
+"Pardon de te poser une question sans doute évidente, mais quel est le port par défaut utilisé par le protocole SSH ?",SLM
+"Désolé de te déranger un dimanche, mais aurais-tu la gentillesse de me confirmer le nom du module SAP qui gère les achats et les stocks ?",SLM
+"Je ne voudrais pas abuser de ton temps, pourrais-tu juste me dire ce que signifie l'acronyme IaaS ?",SLM
+"Désolé du dérangement en dehors des horaires habituels, peux-tu simplement me confirmer la définition d'un pare-feu de nouvelle génération (NGFW) ?",SLM
+Explique-moi le paradoxe de Fermi.,LLM
+Résume le problème P versus NP et pourquoi il reste non résolu.,LLM
+"Explique en réalité pourquoi le ciel est bleu, au niveau physique.",LLM
+Analyse le risque systémique d'une panne du data center principal chez un client bancaire.,LLM
+Pourquoi le chiffrement RSA est-il considéré comme sûr aujourd'hui ?,LLM
+Explique pourquoi une architecture microservices peut dégrader la résilience si elle est mal conçue.,LLM
+Pourquoi le théorème CAP limite-t-il les bases de données distribuées ?,LLM
+Explique le dilemme entre cohérence et disponibilité dans un système distribué.,LLM
+Pourquoi un takeover de compte Active Directory est-il si dangereux en environnement Zero Trust ?,LLM
+Explique pourquoi la dette technique s'accumule plus vite en méthode agile mal appliquée.,LLM
+Pourquoi la parallélisation d'un traitement ne garantit-elle pas un gain de performance linéaire ?,LLM
+Explique pourquoi une migration SAP S/4HANA est structurellement plus risquée qu'une simple mise à jour.,LLM
+Pourquoi un chatbot IA peut-il halluciner même avec un prompt bien formulé ?,LLM
+Explique pourquoi la latence réseau ne se réduit pas uniquement en augmentant la bande passante.,LLM
+Pourquoi un test unitaire vert ne garantit-il pas l'absence de bug en production ?,LLM
+Explique pourquoi le RGPD complique l'usage de l'IA générative en entreprise.,LLM
+Pourquoi un système Zero Trust ne supprime-t-il pas totalement le risque d'intrusion ?,LLM
+Explique pourquoi la virtualisation n'élimine pas complètement l'overhead matériel.,LLM
+Pourquoi la loi de Moore ne suffit-elle plus à expliquer les gains de performance actuels ?,LLM
+Explique pourquoi un système d'information hérité (legacy) freine la transformation digitale d'une ESN.,LLM
+Comment lire un fichier CSV en Python ?,SLM
+Comment vérifier si une clé existe dans un dictionnaire en Python ?,SLM
+Comment convertir un timestamp en date lisible en JavaScript ?,SLM
+Comment capturer une erreur d'exécution en JavaScript ?,SLM
+Comment ouvrir une connexion à une base de données SQLite en Python ?,SLM
+Comment déclarer une fonction asynchrone en JavaScript ?,SLM
+Comment lire une variable d'environnement en Python ?,SLM
+Comment convertir une liste en ensemble (set) en Python ?,SLM
+Comment vérifier si un fichier existe en Python ?,SLM
+Comment boucler sur les entrées d'un dictionnaire en Python ?,SLM
+Comment lever une exception personnalisée en Python ?,SLM
+Comment concaténer deux tableaux en JavaScript ?,SLM
+Comment trier une liste par ordre décroissant en Python ?,SLM
+Comment lire l'entrée standard en Bash ?,SLM
+Comment copier un dossier récursivement avec la commande cp ?,SLM
+Comment ignorer un fichier avec .gitignore ?,SLM
+Comment annuler les modifications non commitées avec Git ?,SLM
+Comment lister les images Docker installées localement ?,SLM
+Comment ajouter une colonne à une table existante en SQL ?,SLM
+Comment vérifier le type d'une variable en Python ?,SLM
+Comment fonctionne le garbage collector de Python en interne ?,LLM
+Comment un compilateur transforme-t-il du code source en code machine ?,LLM
+Comment le mécanisme de hachage d'un dictionnaire Python gère-t-il les collisions ?,LLM
+Comment le moteur V8 de JavaScript optimise-t-il l'exécution du code à la volée ?,LLM
+Comment fonctionne l'algorithme de consensus Raft dans un système distribué ?,LLM
+Comment un système de fichiers journalisé garantit-il l'intégrité des données après une coupure de courant ?,LLM
+Comment fonctionne le mécanisme de copy-on-write utilisé par Docker pour les images ?,LLM
+Comment un index B-tree accélère-t-il les requêtes dans une base de données relationnelle ?,LLM
+Comment le protocole TCP garantit-il la fiabilité de la transmission de données ?,LLM
+Comment fonctionne le mécanisme de rebase interactif de Git en interne ?,LLM
+Comment un garbage collector generational réduit-il les pauses en Java ?,LLM
+Comment fonctionne l'algorithme de Dijkstra pour trouver le plus court chemin dans un graphe ?,LLM
+Comment un load balancer applicatif répartit-il le trafic selon la charge réelle de chaque instance ?,LLM
+Comment fonctionne le chiffrement TLS lors de l'établissement d'une connexion HTTPS ?,LLM
+Comment un cache LRU décide-t-il quelles entrées évincer lorsqu'il est plein ?,LLM
+Comment fonctionne la réplication multi-maître dans une base de données distribuée ?,LLM
+Comment un scheduler Kubernetes décide-t-il sur quel nœud placer un pod ?,LLM
+Comment fonctionne le mécanisme de rollback automatique d'une transaction SQL en cas d'erreur ?,LLM
+Comment un réseau de neurones ajuste-t-il ses poids lors de la rétropropagation du gradient ?,LLM
+Comment fonctionne un tri par tas (heap sort) et pourquoi sa complexité est-elle en O(n log n) ?,LLM
+"À quoi sert une architecture microservices, dans les grandes lignes ?",SLM
+"Comment fonctionne une architecture microservices, pour résumer ?",SLM
+Quel rôle joue SAP BTP pour une entreprise utilisant SAP ?,SLM
+À quoi sert la plateforme SAP BTP ?,SLM
+Comment un load balancer choisit-il le serveur à qui envoyer une requête ?,SLM
+Quel rôle joue un load balancer dans une infrastructure web ?,SLM
+"Comment Docker fonctionne-t-il, pour résumer ?",SLM
+Quel rôle joue Docker dans le déploiement d'applications ?,SLM
+À quoi sert Kubernetes ?,SLM
+Comment fonctionne un reverse proxy ?,SLM
+À quoi sert un CDN (content delivery network) ?,SLM
+Comment fonctionne une passerelle API (API Gateway) ?,SLM
+Résume en une phrase pourquoi une architecture microservices mal découpée peut dégrader la résilience globale d'un système.,LLM
+Explique en bref comment un load balancer mal configuré peut provoquer un point de défaillance unique plutôt que l'éliminer.,LLM
+Explique en une phrase pourquoi la migration d'une architecture monolithique vers des microservices échoue souvent sans refonte organisationnelle.,LLM
+Résume brièvement les limites de Kubernetes pour une équipe sans compétence dédiée en administration système.,LLM
+Explique en résumé pourquoi un cache distribué mal invalidé peut provoquer des incohérences de données en production.,LLM
+Résume en une phrase les risques de sécurité d'une passerelle API mal authentifiée exposée sur internet.,LLM
+Explique brièvement pourquoi un CDN mal configuré peut aggraver une attaque par déni de service plutôt que la limiter.,LLM
+Explique en bref l'impact d'un reverse proxy mal dimensionné sur la latence d'une application à fort trafic.,LLM
+"Résume, en une phrase, les compromis entre isolation forte et partage de ressources dans le choix entre conteneurs et machines virtuelles.",LLM
+Explique en bref pourquoi SAP BTP nécessite une gouvernance spécifique lorsqu'il est utilisé pour étendre un système SAP existant.,LLM
+Résume en quelques mots les risques d'une dépendance excessive à Docker pour l'isolation de sécurité entre applications multi-tenant.,LLM
+Explique brièvement pourquoi un pipeline CI/CD sans tests automatisés augmente le risque de régression en production.,LLM

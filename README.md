@@ -1,3 +1,4 @@
+Présentation :
 Ce projet met en place une architecture de routage en cascade à plusieurs niveaux 
 — allant de filtres heuristiques simples à un petit LLM spécialisé, 
 avec une dernière option de secours — pour orienter les requêtes d'intelligence artificielle 
@@ -6,10 +7,12 @@ les coûts (économiques et environnementaux) et la latence pour la majorité de
 tout en conservant une bonne évolutivité du système.
 
 
+
 Avantages de l'architecture :
 * Très économe : La majorité du trafic est traitée par les étapes les moins coûteuses.
 * Temps de réponse réduit pour la majorité des requêtes : Elles passent par les étapes 1 ou 2.
 * Scalabilité et maintenabilité : Règles métier, embeddings et modèles faciles à modifier via le fichier : parameters.py.
+
 
 
 Workflow :
@@ -25,3 +28,23 @@ Workflow :
 * Étape 4 (optionnelle) : LLM :
         On peut ajouter ou remplacer le SLM par un LLM si besoin d'une très forte fiabilité.
         → Coût d'inférence : Important.
+
+
+
+Commandes python :
+- **`python validate_dataset.py entrainement_classifier/data/dataset_augmented_full.csv`** —> Valider le dataset d'entrainement.
+- **`python validate_dataset.py tests/evaluation/data/eval_dataset.csv`**                  —> Valider le dataset d'évaluation.
+
+- **`python -m entrainement_classifier.entrainement_final`**        —> Entrainer le classificateur.
+- **`python -m entrainement_classifier.finetune_slm_camembert`**    —> Finer tuner le SLM.
+- **`python -m tests.evaluation.evaluate_pipeline`**                —> Evaluer l'ensemble des filtres.
+
+
+
+Commandes Docker :
+- **`open -a Docker`**	                 —> Lancer le daemon Docker
+- **`docker info`**	                     —> Vérifier l'activité du Docker daemon
+
+- **`docker build -t mon-app .`**	     —> Build / rebuild le conteneur
+- **`docker run -p 5000:5000 mon-app`**  —> Lancer le conteneur
+

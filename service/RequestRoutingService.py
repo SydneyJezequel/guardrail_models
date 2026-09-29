@@ -13,6 +13,7 @@ class RequestRoutingService:
 
 
     def __init__(self):
+        """ Constructeur """
         self.heuristic_filter = HeuristicsFilter()
         self.request_classifier = RequestClassifier()
         self.slm_classifier = SlmClassifier()
@@ -20,6 +21,7 @@ class RequestRoutingService:
 
 
     def route_request(self, request):
+        """ Requête de routage """
         # Étape 1 : filtre heuristique
         res = self.heuristic_filter.apply_heuristics(request)
         if res:
@@ -29,6 +31,6 @@ class RequestRoutingService:
         if res:
             return res, "ML Embedding"
         # Étape 3 : petit LLM distillé
-        res = self.slm_classifier.classify(request)
+        res = self.slm_classifier.slm_classify(request)
         return res, "Petit LLM"
 

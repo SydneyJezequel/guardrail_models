@@ -8,13 +8,13 @@ Prérequis : voir tests/conftest.py et tests/README.md.
 
 """
 Ces tests utilisent des mocks pour RequestClassifier et SlmClassifier : Ils
-valident la LOGIQUE de routage, pas la qualité des modèles ML/SLM.
+valident la LOGIQUE de routage. Ils ne valident pas la qualité des modèles ML/SLM.
 """
 
 import inspect
 import pytest
 from data.routing_cases import COMPLEXE_CASES, MODEREE_CASES, SIMPLE_CASES
-
+import service.RequestRoutingService as service_module
 
 
 
@@ -26,6 +26,7 @@ class TestCascadeShortCircuit:
 
     @pytest.mark.parametrize("query", SIMPLE_CASES[:3])
     def test_simple_short_circuits_at_heuristic(self, patched_service, query):
+        """ Teste le filtre Heuristique sur une requête simple -> La cascade s'arrête si étiquette assignée """
         service, ml_mock, slm_mock = patched_service
         label, provenance = service.route_request(query)
         assert provenance == "Heuristique"
@@ -35,6 +36,7 @@ class TestCascadeShortCircuit:
 
     @pytest.mark.parametrize("query", COMPLEXE_CASES[:3])
     def test_complexe_short_circuits_at_heuristic(self, patched_service, query):
+        """ Teste le filtre Heuristique sur une requête complexe -> La cascade s'arrête si étiquette assignée """
         service, ml_mock, slm_mock = patched_service
         label, provenance = service.route_request(query)
         assert provenance == "Heuristique"
@@ -62,6 +64,7 @@ class TestKnownModerateCascadeBug:
 
     @pytest.mark.parametrize("query", MODEREE_CASES[:3])
     def test_moderee_incorrectly_stops_at_heuristic_today(self, patched_service, query):
+        """ Contrôle le bug identifié """
         service, ml_mock, slm_mock = patched_service
         label, provenance = service.route_request(query)
         assert label == "MODEREE"
@@ -89,6 +92,7 @@ class TestDesiredCascadeFallthrough:
 
     @pytest.mark.xfail(reason="Bug connu : MODEREE court-circuite toujours à l'étage 1", strict=False)
     def test_moderee_falls_through_to_ml(self, patched_service):
+        """ Vérifie qu'un cas MODEREE est bien traité par l'étage ML (embeddings). """
         service, ml_mock, slm_mock = patched_service
         ml_mock.apply_classifier.return_value = "MODEREE"
         label, provenance = service.route_request(MODEREE_CASES[0])
@@ -99,6 +103,7 @@ class TestDesiredCascadeFallthrough:
 
     @pytest.mark.xfail(reason="Bug connu : MODEREE court-circuite toujours à l'étage 1", strict=False)
     def test_ml_unconfident_falls_through_to_slm(self, patched_service):
+        """ Vérifie qu'un cas MODEREE est escaladé vers le petit LLM quand le ML n'est pas confiant. """
         service, ml_mock, slm_mock = patched_service
         ml_mock.apply_classifier.return_value = None  # confiance insuffisante
         slm_mock.slm_classify.return_value = "COMPLEXE"
@@ -106,7 +111,6 @@ class TestDesiredCascadeFallthrough:
         slm_mock.slm_classify.assert_called_once()
         assert provenance == "Petit LLM"
         assert label == "COMPLEXE"
-
 
 
 
@@ -122,13 +126,12 @@ class TestSlmClassifierContract:
 
 
     def test_orchestrator_calls_existing_slm_method(self):
-        import service.RequestRoutingService as service_module
+        """ Vérifie que l'orchestrateur appelle la bonne méthode du petit LLM. """
         source = inspect.getsource(service_module.RequestRoutingService.route_request)
         assert "slm_classifier.slm_classify(" in source, (
             "route_request() doit appeler self.slm_classifier.slm_classify(...) "
             "et non .classify(...), qui n'existe pas sur SlmClassifier."
         )
-
 
 
 
@@ -140,6 +143,7 @@ class TestReturnContract:
 
     @pytest.mark.parametrize("query", SIMPLE_CASES[:2] + COMPLEXE_CASES[:2])
     def test_returns_tuple_of_two(self, patched_service, query):
+        """  """
         service, _, _ = patched_service
         result = service.route_request(query)
         assert isinstance(result, tuple)

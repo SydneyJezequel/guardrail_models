@@ -1,0 +1,300 @@
+text,label
+Quelle est la différence entre un CV et une lettre de motivation ?,SLM
+Explique comment détecter un mouvement latéral d'un attaquant au sein d'un réseau d'entreprise compromis.,LLM
+Rédige un argumentaire pour convaincre un comité d'investissement d'financer un projet à ROI incertain mais à fort impact.,LLM
+Convertis 12 pouces en centimètres.,SLM
+Formate cette heure au format 24h : 8h15 du soir.,SLM
+Élabore une stratégie de diversification pour une entreprise mono-produit confrontée à un marché en déclin.,LLM
+Explique comment un test A/B mal conçu peut conduire à des conclusions statistiquement trompeuses.,LLM
+Convertis 20 nœuds en km/h.,SLM
+"Conçois une architecture de haute disponibilité pour une base de données transactionnelle avec un objectif de disponibilité de 99,99%.",LLM
+Quelle est la capitale de la Thaïlande ?,SLM
+Analyse ce code Java multi-thread et identifie les sources potentielles de deadlock.,LLM
+Analyse les causes du déclin des pollinisateurs et ses conséquences sur la sécurité alimentaire mondiale.,LLM
+Analyse les effets d'un moratoire sur les nouvelles constructions sur les prix de l'immobilier local.,LLM
+Analyse les risques d'une dépendance excessive à un fournisseur unique dans une chaîne d'approvisionnement mondiale.,LLM
+Analyse la dette technique d'une architecture applicative vieillissante et propose une stratégie de modernisation progressive.,LLM
+Combien font 552 divisé par 24 ?,SLM
+Qu'est-ce qu'un linter en programmation ?,SLM
+Conçois une stratégie de gestion des versions d'API pour une application exposée à de multiples clients externes.,LLM
+Quel est le symbole chimique du zinc ?,SLM
+Conçois un plan de réponse à incident pour une entreprise victime d'une attaque par rançongiciel touchant plusieurs serveurs.,LLM
+Rédige un SMS pour reporter un rendez-vous au lendemain.,SLM
+Qu'est-ce que SAP FICO ?,SLM
+"Ce n'est vraiment pas urgent, mais aurais-tu deux secondes pour me dire ce qu'est un acronyme ?",SLM
+Traduis « je suis fatigué » en coréen.,SLM
+Explique les mécanismes de formation des ouragans et pourquoi leur intensité augmente avec le réchauffement climatique.,LLM
+Qu'est-ce qu'une zone démilitarisée (DMZ) ?,SLM
+Qu'est-ce qu'un code de mouvement de stock dans SAP MM ?,SLM
+Quelle est la différence entre le net et le brut sur une fiche de paie ?,SLM
+Combien font 78 + 10 ?,SLM
+Compare les architectures serverless et conteneurisées pour une application à forte variabilité de charge.,LLM
+Quel est 9% de 300 ?,SLM
+Rédige une analyse critique des biais algorithmiques dans les systèmes de notation de crédit.,LLM
+Rédige une évaluation des risques pour le déploiement d'un robot collaboratif sur une chaîne de production.,LLM
+Quel est 2% de 800 ?,SLM
+Explique le concept de dette environnementale et comment certains économistes proposent de la comptabiliser.,LLM
+"Sans vouloir te déranger plus que nécessaire, pourrais-tu juste me dire quelle est la capitale du Canada ?",SLM
+"Analyse les avantages et limites du fédéralisme comme mode d'organisation politique, avec des exemples concrets.",LLM
+Analyse les compromis entre cohérence et disponibilité dans un système distribué selon le théorème CAP.,LLM
+Explique comment un système de recommandation peut créer une bulle de filtre et quelles solutions existent.,LLM
+Traduis « bienvenue » en polonais.,SLM
+Explique la différence entre corrélation et causalité à l'aide d'un exemple tiré de l'épidémiologie.,LLM
+"Explique le concept d'entropie en thermodynamique et en théorie de l'information, avec un parallèle entre les deux.",LLM
+Quel est le symbole chimique du cuivre ?,SLM
+Qu'est-ce que le module SAP MM ?,SLM
+Compare la mécanique quantique et la relativité générale sur la notion de temps.,LLM
+Qu'est-ce qu'un centre de coûts dans SAP FICO ?,SLM
+Explique le rôle de la banque centrale dans la régulation de la masse monétaire et ses outils principaux.,LLM
+Analyse les compromis entre une infrastructure on-premise et une infrastructure cloud public pour une entreprise du secteur bancaire.,LLM
+Comment déclarer un tableau à deux dimensions en Java ?,SLM
+Quelle est la capitale de l'Égypte ?,SLM
+Quel est le symbole chimique de l'azote ?,SLM
+Compare les stratégies de tarification dynamique et de tarification fixe pour une compagnie aérienne.,LLM
+Conçois une stratégie de gestion des migrations de schéma de base de données sans interruption de service.,LLM
+Explique le fonctionnement d'une preuve à divulgation nulle de connaissance et un cas d'usage concret.,LLM
+Quel est le symbole chimique de l'hélium ?,SLM
+Quelle est la capitale de l'Islande ?,SLM
+Quel est le symbole chimique du sodium ?,SLM
+Qu'est-ce qu'un délai de rétractation ?,SLM
+Convertis 15 °C en Fahrenheit.,SLM
+Résume le problème P versus NP et pourquoi il reste un enjeu majeur en informatique théorique.,LLM
+Analyse les performances de cette fonction récursive et propose une version itérative ou mémoïsée plus efficace.,LLM
+Analyse les conséquences géopolitiques du contrôle des terres rares par la Chine sur l'industrie technologique mondiale.,LLM
+Quelle est la capitale du Canada ?,SLM
+Compare les stratégies de quantization pour réduire la taille d'un modèle de langage sans trop dégrader ses performances.,LLM
+"Explique la différence entre apprentissage few-shot et zero-shot, avec un exemple d'application pour chacun.",LLM
+Qu'est-ce qu'une architecture monolithique ?,SLM
+Explique comment un modèle de langage peut être exposé à des attaques par injection de prompt et quelles contre-mesures existent.,LLM
+Explique le fonctionnement de l'algorithme de tri rapide (quicksort) et sa complexité dans le pire des cas.,LLM
+"Conçois une architecture de cascade de modèles pour optimiser le coût d'inférence, en justifiant le rôle de chaque étage.",LLM
+Explique comment mettre en place un plan de reprise après sinistre (PRA) pour une infrastructure critique avec un RTO de 4 heures.,LLM
+Qu'est-ce qu'une API REST ?,SLM
+"Juste par curiosité, et sans que ce soit important, combien font environ 9 fois 12 ?",SLM
+Compare les approches agiles Scrum et Kanban pour la gestion d'un projet logiciel à équipe réduite.,LLM
+Qu'est-ce qu'un message broker ?,SLM
+Explique comment mettre en place une revue de code efficace dans une équipe de développement distribuée sur plusieurs fuseaux horaires.,LLM
+Rédige une phrase pour souhaiter un bon rétablissement à un proche.,SLM
+Conçois un schéma d'intégration entre une application legacy et un nouveau système via un ESB ou une architecture API-first.,LLM
+Que signifie le sigle ERP ?,SLM
+Quelle est la capitale de l'Argentine ?,SLM
+Convertis 500 grammes en onces.,SLM
+Analyse les raisons de l'échec de plusieurs fusions-acquisitions dans le secteur technologique et les facteurs communs.,LLM
+Analyse les vecteurs d'attaque possibles d'une infrastructure Kubernetes exposée publiquement et propose des mesures de durcissement.,LLM
+Résume ce commentaire client en une phrase courte.,SLM
+Qu'est-ce qu'un serveur proxy ?,SLM
+"Compare les architectures de diffusion et les GAN pour la génération d'images, avec leurs avantages respectifs.",LLM
+Quelle est la capitale de la Finlande ?,SLM
+Écris une fonction Ruby qui inverse un tableau.,SLM
+Quel est le pluriel de « travail » ?,SLM
+Quel rôle joue SAP BTP dans l'écosystème applicatif SAP ?,SLM
+Explique le principe de l'apprentissage par transfert en deep learning et ses avantages pratiques.,LLM
+Traduis « à quelle heure ? » en grec.,SLM
+Que faire si une clé USB n'est pas reconnue par mon PC ?,SLM
+Fais un résumé en 5 mots de ce titre d'article de presse.,SLM
+Qu'est-ce qu'un token en NLP ?,SLM
+Quel est le symbole chimique du silicium ?,SLM
+Explique comment auditer la conformité d'une infrastructure cloud au regard des normes ISO 27001 et SOC 2.,LLM
+Quel est l'antonyme de « généreux » ?,SLM
+Combien font 280 divisé par 20 ?,SLM
+Comment déclarer une constante en Go ?,SLM
+Conçois un pipeline CI/CD pour un monorepo contenant plusieurs services avec des dépendances croisées.,LLM
+Qu'est-ce qu'une clause suspensive ?,SLM
+Compare les mérites du scrutin proportionnel et du scrutin majoritaire sur la représentativité parlementaire.,LLM
+Qu'est-ce qu'une architecture microservices ?,SLM
+Qu'est-ce qu'une holding ?,SLM
+Explique le fonctionnement des marchés de quotas d'émission de CO2 et leurs limites observées en pratique.,LLM
+Comment créer un tuple vide en Python ?,SLM
+Pourquoi mon casque Bluetooth ne se connecte plus ?,SLM
+Qu'est-ce qu'un cache applicatif ?,SLM
+Explique la théorie des jeux appliquée aux enchères et pourquoi certains formats favorisent la sincérité des offres.,LLM
+Écris une requête SQL qui compte le nombre de lignes d'une table.,SLM
+Écris un dialogue de médiation entre deux associés en désaccord sur la direction stratégique de leur entreprise.,LLM
+Conçois un système de gestion des identités pour une entreprise multinationale avec plusieurs filiales autonomes.,LLM
+Rédige un plan de communication de crise pour une entreprise après une cyberattaque touchant des données clients.,LLM
+"Explique la différence entre validité interne et externe dans une étude scientifique, avec des exemples.",LLM
+Quelle est la capitale du Maroc ?,SLM
+Qu'est-ce que le RAG (retrieval-augmented generation) ?,SLM
+Quelle est la capitale du Vietnam ?,SLM
+Analyse ce code legacy PHP et propose un plan de modernisation vers un framework moderne.,LLM
+"Désolé de te solliciter pour si peu, mais sais-tu combien de temps dure une année sur Mars ?",SLM
+Quelle est la capitale du Chili ?,SLM
+Conçois une stratégie de gouvernance des rôles et autorisations SAP pour séparer les tâches sensibles (SoD) entre MM et FICO.,LLM
+Analyse les enjeux de la neutralité du net et les arguments des différentes parties prenantes.,LLM
+À quoi sert concrètement un load balancer dans une infrastructure web ?,SLM
+"Explique comment évaluer objectivement les hallucinations d'un LLM en production, avec des métriques concrètes.",LLM
+Qu'est-ce qu'un apport en nature ?,SLM
+Écris une fonction Python qui vérifie si une liste est triée.,SLM
+Quelle est la capitale du Pérou ?,SLM
+Que faire si une application plante au lancement sur mon téléphone ?,SLM
+Qu'est-ce qu'un modèle de langage ?,SLM
+Traduis « s'il vous plaît » en turc.,SLM
+Qu'est-ce que le chiffrement de bout en bout ?,SLM
+Quel est 25% de 890 ?,SLM
+Explique les mécanismes biologiques de la résistance aux antibiotiques et les enjeux de santé publique associés.,LLM
+Analyse les causes de la surpêche mondiale et évalue l'efficacité des quotas internationaux actuels.,LLM
+Explique comment intégrer Joule avec des données SAP FICO pour générer des prévisions budgétaires automatisées.,LLM
+Compare l'apprentissage par renforcement et l'apprentissage supervisé sur un cas d'usage de conduite autonome.,LLM
+Comment Docker isole-t-il une application de son environnement hôte ?,SLM
+Rédige une légende courte pour une photo de coucher de soleil.,SLM
+Conçois un plan de migration progressive d'un monolithe vers des microservices (strangler pattern) pour une application critique en production.,LLM
+Explique le principe du chiffrement homomorphe et pourquoi il intéresse le cloud computing.,LLM
+"Conçois une stratégie de gestion des secrets (clés API, mots de passe) dans un pipeline de déploiement automatisé.",LLM
+Qu'est-ce qu'un transformeur en deep learning ?,SLM
+Conçois le processus de bout en bout pour l'intégration du module SAP MM avec SAP SD dans un scénario de vente avec approvisionnement direct.,LLM
+Compare les impacts sanitaires et économiques d'une taxe sur les boissons sucrées dans plusieurs pays.,LLM
+Convertis 6 gallons en litres.,SLM
+Explique le principe de la dette technique en développement logiciel et comment la mesurer objectivement.,LLM
+"Conçois un système de recommandation pour une plateforme de streaming, en détaillant les données nécessaires et les biais possibles.",LLM
+Qu'est-ce qu'une architecture événementielle ?,SLM
+Combien font 7 + 2 ?,SLM
+Conçois un plan de monitoring pour détecter la dérive de données (data drift) d'un modèle en production.,LLM
+Quel est le symbole chimique du calcium ?,SLM
+Rédige une note de synthèse comparant trois fournisseurs cloud pour une migration d'infrastructure d'entreprise.,LLM
+Quel est le symbole chimique du soufre ?,SLM
+Quel est le symbole chimique du argent ?,SLM
+Analyse les causes possibles d'une fuite mémoire dans une application Go tournant en production depuis plusieurs semaines.,LLM
+Conçois une stratégie de rétention client pour un service par abonnement confronté à un taux de désabonnement élevé.,LLM
+Quelle est la capitale de la Grèce ?,SLM
+Écris une commande Git pour annuler le dernier commit local.,SLM
+Écris un slogan de 4 mots pour une marque de thé.,SLM
+Qu'est-ce qu'un API Gateway ?,SLM
+Comment déclarer une interface en TypeScript ?,SLM
+Quelle est la capitale du Kenya ?,SLM
+Conçois une stratégie de guardrails pour un chatbot d'entreprise exposé à des utilisateurs externes.,LLM
+Écris un titre court pour un article sur le télétravail.,SLM
+Explique comment fonctionne la blockchain Ethereum et en quoi elle diffère de celle de Bitcoin.,LLM
+Explique comment implémenter un système de feature flags pour déployer progressivement une nouvelle fonctionnalité.,LLM
+Quelle est la différence entre un ordre d'achat et une demande d'achat dans SAP MM ?,SLM
+"Conçois un pipeline RAG complet pour interroger une base documentaire interne, en détaillant l'indexation, le chunking et le reranking.",LLM
+Convertis 8 pieds en centimètres.,SLM
+Donne-moi 3 synonymes du mot « joyeux ».,SLM
+Qu'est-ce qu'un jeu de données d'entraînement ?,SLM
+Traduis « où est la gare ? » en anglais.,SLM
+"Compare les traitements chirurgical et non chirurgical d'une hernie discale, avec leurs taux de succès respectifs.",LLM
+Analyse les facteurs de succès et d'échec des programmes de fidélité dans le commerce de détail.,LLM
+Rédige un plan de transition énergétique pour une PME industrielle visant la neutralité carbone en 10 ans.,LLM
+Qu'est-ce qu'un IBAN ?,SLM
+Qu'est-ce qu'une fonction d'activation ReLU ?,SLM
+Combien font 84 + 5 ?,SLM
+Analyse les tensions entre liberté d'expression et modération de contenu sur les réseaux sociaux.,LLM
+Convertis 3 tonnes en kilogrammes.,SLM
+Élabore une feuille de route produit sur 12 mois pour une startup devant arbitrer entre croissance et rentabilité.,LLM
+Qu'est-ce qu'une attaque par déni de service (DDoS) ?,SLM
+Quelle est la capitale du Portugal ?,SLM
+Explique comment implémenter le pattern CQRS et en quoi il diffère d'une architecture CRUD classique.,LLM
+Qu'est-ce qu'un prompt système ?,SLM
+Explique les différences entre droit civil et common law et leurs implications pratiques pour un contrat international.,LLM
+Qu'est-ce qu'un statut auto-entrepreneur ?,SLM
+Qu'est-ce qu'un hyperparamètre ?,SLM
+Explique comment fonctionne l'attention multi-têtes dans un transformeur et pourquoi elle améliore la représentation contextuelle.,LLM
+Analyse les compromis entre fine-tuning complet et LoRA pour adapter un modèle de langage à un domaine métier spécifique.,LLM
+"Explique comment Joule peut être utilisé pour automatiser la création de commandes d'achat dans SAP MM, et quelles données seraient nécessaires.",LLM
+Qu'est-ce qu'un certificat SSL ?,SLM
+À quoi sert le module SAP SD dans un ERP ?,SLM
+Combien font 31 + 6 ?,SLM
+Explique le rôle du microbiote intestinal dans le système immunitaire et les recherches récentes sur le sujet.,LLM
+Qu'est-ce qu'un embedding ?,SLM
+Quelle est la capitale de la Norvège ?,SLM
+Compare les modèles de gouvernance décentralisée des DAO avec les structures d'entreprise traditionnelles.,LLM
+Comment afficher la date du jour en Bash ?,SLM
+Explique comment concevoir une architecture de sauvegarde 3-2-1 pour une infrastructure hybride cloud/on-premise.,LLM
+"Explique comment concevoir une architecture multi-tenant pour un SaaS B2B, en garantissant l'isolation des données entre clients.",LLM
+Analyse les écarts de facturation entre SAP SD et SAP FICO pour un scénario de vente international avec plusieurs devises.,LLM
+Cite un instrument de musique à cordes.,SLM
+Explique comment gérer la résilience et le repli (circuit breaker) dans une architecture de microservices interdépendants.,LLM
+"Conçois une architecture d'intégration entre SAP BTP et un système CRM tiers, en détaillant les flux de données et la gestion des erreurs.",LLM
+Analyse les conséquences économiques d'une hausse du salaire minimum sur l'emploi dans les petites entreprises.,LLM
+Explique comment fonctionne un réseau de neurones convolutif et pourquoi il est adapté à la vision par ordinateur.,LLM
+Analyse les causes historiques et structurelles des inégalités d'accès à l'eau potable en Afrique subsaharienne.,LLM
+Qu'est-ce qu'une condition de prix dans SAP SD ?,SLM
+Analyse les impacts d'une architecture orientée événements sur la cohérence des données dans un système de commande e-commerce.,LLM
+Compare les politiques monétaires non conventionnelles (quantitative easing) mises en place après 2008 et 2020.,LLM
+Combien font 46 - 10 ?,SLM
+Analyse les risques de sécurité liés à l'exposition d'API SAP BTP vers des systèmes externes non maîtrisés.,LLM
+Quelle est la capitale de la Nouvelle-Zélande ?,SLM
+Analyse les risques d'une architecture cloud hybride pour une entreprise soumise à des contraintes de souveraineté des données.,LLM
+Analyse les avantages et inconvénients d'une architecture serverless pour un backend à trafic très irrégulier.,LLM
+Analyse les enjeux éthiques du séquençage génétique prénatal et les cadres réglementaires existants.,LLM
+Explique le mécanisme d'action des anticorps monoclonaux et leur usage en oncologie.,LLM
+Conçois un protocole d'évaluation comparative (benchmark) entre plusieurs LLM pour une tâche de classification de tickets support.,LLM
+Traduis « bon voyage » en arabe.,SLM
+"Rien de grave, juste une question comme ça : quelle est la vitesse de la lumière dans le vide ?",SLM
+Compare les approches de personnalisation via extensions SAP BTP (side-by-side) et modifications classiques (in-app) pour un module SAP SD.,LLM
+Qu'est-ce qu'un pare-feu (firewall) ?,SLM
+Analyse les risques opérationnels et réputationnels d'un rappel produit massif pour une entreprise agroalimentaire.,LLM
+Conçois un protocole expérimental pour tester l'efficacité d'un nouveau médicament contre placebo.,LLM
+Comment gérer une exception en Python avec try/except ?,SLM
+"Explique comment configurer un flux de validation des demandes d'achat à plusieurs niveaux dans SAP MM, en tenant compte des seuils de montant.",LLM
+Explique comment fonctionne l'édition génomique CRISPR-Cas9 et les débats éthiques qu'elle soulève.,LLM
+Rédige un plan pédagogique différencié pour une classe hétérogène en mathématiques au collège.,LLM
+Qu'est-ce qu'une variable globale ?,SLM
+Conçois une stratégie Zero Trust pour sécuriser l'accès aux applications internes d'une entreprise distribuée sur plusieurs sites.,LLM
+Explique comment concevoir un système idempotent pour le traitement de paiements dans une architecture distribuée.,LLM
+Écris une fonction Rust qui retourne le maximum de deux nombres.,SLM
+Analyse les enjeux de biais et d'équité dans un modèle de scoring de crédit basé sur du machine learning.,LLM
+Explique comment structurer le plan comptable dans SAP FICO pour une entreprise multi-filiales avec des devises différentes.,LLM
+Analyse les causes de la volatilité des cryptomonnaies comparée à celle des devises traditionnelles.,LLM
+"Débogue ce service Node.js qui répond par intermittence avec une erreur 504 sous forte charge, en proposant une méthode d'investigation.",LLM
+Qu'est-ce qu'un VPN ?,SLM
+Explique-moi le paradoxe de Fermi et les principales hypothèses avancées pour le résoudre.,LLM
+Explique comment un consensus par preuve de participation diffère d'un consensus par preuve de travail.,LLM
+Analyse le rôle des lobbys dans le processus législatif européen et ses effets sur la démocratie représentative.,LLM
+Analyse les impacts d'une migration de SAP ECC vers SAP S/4HANA sur les processus FICO existants.,LLM
+Élabore un plan de reprise des données pour la migration des stocks depuis un ancien ERP vers SAP MM.,LLM
+Conçois une stratégie de gestion des identités et des accès (IAM) pour une entreprise avec plusieurs milliers d'employés.,LLM
+Qu'est-ce qu'un design pattern ?,SLM
+Analyse la structure narrative en trois actes et pourquoi elle reste dominante dans le cinéma hollywoodien.,LLM
+Explique comment migrer une base de code JavaScript vers TypeScript progressivement sans interrompre le développement.,LLM
+Qu'est-ce qu'un SOC (Security Operations Center) ?,SLM
+Traduis « il fait froid » en russe.,SLM
+"Conçois un scénario de test d'intégration bout-en-bout couvrant SAP MM, SD et FICO pour un processus order-to-cash.",LLM
+Comment vérifier la version de Node.js installée ?,SLM
+"Pourquoi le ciel est-il bleu, en réalité, au niveau physique ?",LLM
+Écris une phrase pour féliciter un ami pour son nouvel emploi.,SLM
+Qu'est-ce que le surapprentissage (overfitting) ?,SLM
+Quel est le symbole chimique du potassium ?,SLM
+Rédige un plan de formation sur 6 mois pour monter en compétence une équipe sur la cybersécurité.,LLM
+Combien font 97 - 10 ?,SLM
+Compare les stratégies d'internationalisation par franchise et par filiale pour une enseigne de restauration.,LLM
+"Conçois un protocole d'authentification sécurisé pour une application bancaire mobile, en justifiant chaque choix technique.",LLM
+Conçois un plan de continuité d'activité pour une entreprise industrielle exposée à des risques climatiques croissants.,LLM
+Analyse les compromis entre une architecture monolithique modulaire et une architecture microservices pour une équipe de 8 développeurs.,LLM
+"Conçois une stratégie de tests automatisés (unitaires, intégration, end-to-end) pour une application critique en cours de refonte.",LLM
+Analyse les implications de la loi européenne sur l'IA (AI Act) pour le déploiement d'un système de classification à haut risque.,LLM
+Compare les approches keynésienne et monétariste face à une situation de forte inflation.,LLM
+Pourquoi ma souris sans fil répond-elle avec du retard ?,SLM
+Combien font 504 divisé par 9 ?,SLM
+"Compare les régimes de retraite par répartition et par capitalisation, avec leurs risques respectifs à long terme.",LLM
+Compare les stratégies vaccinales adoptées par plusieurs pays pendant une pandémie et leurs résultats respectifs.,LLM
+Rédige un argumentaire juridique sur la responsabilité d'un fabricant en cas de défaillance d'un véhicule autonome.,LLM
+Qu'est-ce qu'une pull request ?,SLM
+Pourquoi mon écran d'ordinateur reste-t-il noir au démarrage ?,SLM
+Qu'est-ce qu'un test unitaire ?,SLM
+Qu'est-ce qu'un test d'intrusion (pentest) ?,SLM
+Analyse les effets d'une politique de quotas d'immigration sur le marché du travail à court et long terme.,LLM
+Analyse les risques de sécurité liés à l'utilisation d'API tierces non auditées dans une infrastructure critique.,LLM
+Traduis « bibliothèque » en néerlandais.,SLM
+"Explique la différence entre un modèle de langage et un moteur de recherche traditionnel, avec leurs limites respectives.",LLM
+Conçois une architecture réseau segmentée pour isoler les systèmes industriels (OT) des systèmes informatiques classiques (IT).,LLM
+Analyse les causes structurelles de la crise du logement dans les grandes métropoles occidentales.,LLM
+Compare les modèles économiques de l'abonnement et de la vente à l'unité pour une entreprise de logiciels.,LLM
+Quel est le symbole chimique du chlore ?,SLM
+Quel est 24% de 280 ?,SLM
+Donne-moi la liste des mois de l'année en anglais.,SLM
+Qu'est-ce qu'une fonction récursive ?,SLM
+Explique le concept de dilemme moral du tramway et ses variantes appliquées aux véhicules autonomes.,LLM
+Conçois l'architecture d'un système de messagerie temps réel supportant plusieurs millions d'utilisateurs simultanés.,LLM
+Combien font 30 x 26 ?,SLM
+Écris une fonction qui compte les occurrences d'un caractère dans une chaîne.,SLM
+Écris une fonction PHP qui compte les voyelles d'une chaîne.,SLM
+"Conçois l'architecture applicative d'une plateforme e-commerce capable de gérer des pics de charge lors de soldes, en détaillant la scalabilité.",LLM
+"Refactore cette classe Python de 400 lignes en respectant le principe de responsabilité unique, sans casser l'API publique existante.",LLM
+Quel est le symbole chimique du magnésium ?,SLM
+Analyse les impacts psychologiques du télétravail prolongé sur la cohésion d'équipe et propose des mesures correctives.,LLM
+Rédige un plan d'intégration post-fusion pour harmoniser les systèmes d'information de deux entreprises.,LLM
+Analyse pourquoi certaines start-ups technologiques choisissent de rester privées plutôt que d'entrer en bourse.,LLM
+Traduis « merci beaucoup » en japonais.,SLM
+Qu'est-ce que le versionnage sémantique (semver) ?,SLM
+Convertis 4 hectares en mètres carrés.,SLM
+Traduis « bonne journée » en suédois.,SLM

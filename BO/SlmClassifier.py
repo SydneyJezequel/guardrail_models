@@ -1,5 +1,6 @@
 from transformers import pipeline
 from config.parameters import SLM_MODEL, SLM_MODEL_TASK
+from config.paths import resolve
 
 
 
@@ -7,17 +8,18 @@ from config.parameters import SLM_MODEL, SLM_MODEL_TASK
 
 
 class SlmClassifier:
-    """ SLM distillé pour classifier du texte """
+    """ SLM fine-tuné pour classifier du texte """
 
 
 
     def __init__(self, model_name=SLM_MODEL):
         """ Constructeur """
-        self.llm = pipeline(SLM_MODEL_TASK, model=model_name)
+        self.llm = pipeline(SLM_MODEL_TASK, model=resolve(model_name))
 
 
 
     def slm_classify(self, text):
-        """Classifie le texte donné et retourne le résultat"""
-        return self.llm(text)
+        """ Classifie le texte et retourne la prédiction (SLM ou LLM) """
+        result = self.llm(text)
+        return result[0]['label']
 

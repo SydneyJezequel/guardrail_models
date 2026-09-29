@@ -1,23 +1,45 @@
-FROM python:3.10-slim
+# --- Image légère Python 3.11 : requis par scikit-learn==1.9.1 (utilisé pour entraîner classifier.joblib) ---
+FROM python:3.11-slim
 
 
-# Créé le répertoire :
+# --- Variables d'environnement ---
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONPATH=/app
+ENV HF_HOME=/app/.cache/huggingface
+
+
+# --- Répertoire de travail ---
 WORKDIR /app
 
-# Installe les paquets systèmes :
-RUN apt-get update && \
-    apt-get install -y --no-install-recommends gcc git && \
-    rm -rf /var/lib/apt/lists/*
 
-# Copie le fichier de dépendances :
-COPY requirements.txt .
+# --- Dépendances système pour la compilation des packages Python ---
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
 
-# Installe les dépendances :
-RUN pip install --upgrade pip && \
-    pip install --no-cache-dir -r requirements.txt
 
-# Copie le projet :
-COPY . .
+# --- 1. Dépendances Python ---
+COPY requirements.txt /app/
+RUN pip install --no-cache-dir -r requirements.txt \
+    --extra-index-url https://download.pytorch.org/whl/cpu
 
-# Démarre le conteneur :
-CMD ["python", "query_router.py"]
+
+# --- 2. Pré-téléchargement du modèle d'embedding Hugging Face ---
+COPY config/ /app/config/
+RUN python -c "from config.parameters import EMBEDDINGS_MODEL; from sentence_transformers import SentenceTransformer; SentenceTransformer(EMBEDDINGS_MODEL)"
+
+# --- 3. Reste du projet (inclut entrainement_classifier/models/ (classifier.joblib + slm_camembert/) ---
+COPY . /app/
+
+
+# --- 4. Utilisateur non-privilégié (bonne pratique : éviter de tourner en root) ---
+RUN useradd -m appuser && chown -R appuser:appuser /app
+USER appuser
+
+
+# --- 5. Lancement du serveur Flask (IHM navigateur) sur le port 5000 ---
+EXPOSE 5000
+CMD ["python", "main.py"]
+

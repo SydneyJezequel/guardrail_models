@@ -41,11 +41,11 @@ class HeuristicsFilter:
     def route_request(self, score):
         """ Routage des requêtes """
         if score >= self.seuil_de_complexite:
-            return "COMPLEXE"
+            return "LLM"
         elif score <= self.seuil_de_simplicite:
-            return "SIMPLE"
+            return "SLM"
         else:
-            return "MODEREE"
+            return None
 
 
 

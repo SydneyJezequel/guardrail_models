@@ -2,12 +2,10 @@
 
 
 
-
 ## Installation :
 ```bash
-pip install pytest --break-system-packages   # ou dans un venv, sans ce flag
+pip install pytest --break-system-packages
 ```
-
 
 
 
@@ -19,12 +17,10 @@ pytest -v
 
 
 
-
 Pour ne lancer qu'un fichier :
 ```bash
 pytest tests/test_heuristics_filter.py -v
 ```
-
 
 
 
@@ -34,10 +30,8 @@ pytest tests/test_heuristics_filter.py -v
 
 
 
-
 ## Bugs déjà détectés par cette suite :
 Deux tests sont volontairement conçus pour révéler des bugs présents dans le code fourni :
-
 
 1. **`TestKnownModerateCascadeBug`** (dans `test_routing_service.py`) — documente que `HeuristicsFilter.route_request()` renvoie toujours une chaîne non vide, donc le `if res:` dans `RequestRoutingService.route_request()` est toujours vrai : les étages 2 (ML) et 3 (SLM) ne sont **jamais** atteints, même pour une requête MODEREE. Ce test passe aujourd'hui (il documente le bug), et échouera une fois corrigé — ce sera le signal de le supprimer.
    **Fix suggéré** : dans `HeuristicsFilter.apply_heuristics`, renvoyer `None` (ou une chaîne vide) quand le résultat serait `"MODEREE"`, pour laisser la cascade décider :
@@ -47,7 +41,6 @@ Deux tests sont volontairement conçus pour révéler des bugs présents dans le
        label = self.route_request(score)
        return label if label != "MODEREE" else None
    ```
-
 
 2. **`TestSlmClassifierContract`** (dans `test_routing_service.py`) — vérifie que `route_request()` appelle bien `self.slm_classifier.slm_classify(...)` et non `.classify(...)`, qui n'existe pas sur `SlmClassifier`. Ce test **échoue** tant que ce n'est pas corrigé.
    **Fix suggéré** :

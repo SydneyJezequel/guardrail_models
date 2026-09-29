@@ -1,5 +1,5 @@
 """
-Jeux de requêtes de test pour le routeur, organisés par label attendu.
+Jeux de requêtes de test pour le routeur, organisés par label.
 """
 
 """
@@ -15,6 +15,8 @@ Ces cas servent à :
 
 
 
+
+# --- Cas simples (A assigner au SLM) ---
 SIMPLE_CASES = [
     "Quelle est l'adresse de la banque ?",
     "Quels sont vos horaires d'ouverture ?",
@@ -30,6 +32,8 @@ SIMPLE_CASES = [
 
 
 
+
+# --- Etiquettes escaladé à l'étage supérieur (ni SLM , ni LLM) ---
 MODEREE_CASES = [
     "Je souhaite ouvrir un compte joint mais j'hésite entre une formule "
     "classique et premium, pouvez-vous m'expliquer la différence ?",
@@ -48,6 +52,8 @@ MODEREE_CASES = [
 
 
 
+
+# --- Cas complexes (A assigner au LLM)  ---
 COMPLEXE_CASES = [
     "Je souhaite transférer des fonds vers un compte à l'étranger, mais la "
     "devise n'est pas proposée, quels sont les frais appliqués, quel taux "
@@ -81,9 +87,9 @@ COMPLEXE_CASES = [
 
 
 
-# Cas volontairement ambigus : ni clairement simples ni clairement complexes.
-# Utiles pour tester la cascade vers l'étage ML / SLM une fois le bug
-# MODEREE corrigé (Voir : TestDesiredCascadeFallthrough).
+
+# --- Cas ambigus (ni clairement simples ni clairement complexes) ---
+# Ils testent la cascade vers l'étage ML / SLM une fois le bug
 AMBIGUOUS_CASES = [
     "J'ai une question sur mon compte, c'est un peu particulier, "
     "pouvez-vous m'aider ?",
@@ -93,8 +99,9 @@ AMBIGUOUS_CASES = [
 
 
 
-# Cas limites de robustesse : Ils ne doivent jamais faire planter le pipeline,
-# quel que soit le label retourné.
+
+# --- Cas limites de robustesse ---
+# Ils ne doivent pas faire planter le pipeline, quel que soit le label retourné.
 EDGE_CASES = [
     "",
     "?",
