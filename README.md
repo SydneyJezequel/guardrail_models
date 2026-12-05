@@ -22,7 +22,7 @@ Workflow :
 * Étape 2 : Embedding + Classificateur (si heuristique n’a rien trouvé) :
         Les requêtes sont transformées en vecteurs et envoyées à un modèle qui les classe selon leur complexité.
         → Coût d'inférence : Minime, latence très faible.
-* Étape 3 : Petit LLM distillé (spécialisé) :
+* Étape 3 : Petit SLM fine-tuné (spécialisé) :
         Il répond aux questions les plus pointues sur l'activité de l'entreprise.
         → Coût d'inférence : Plus important mais restreint car on reste sur un SLM.
 * Étape 4 (optionnelle) : LLM :
